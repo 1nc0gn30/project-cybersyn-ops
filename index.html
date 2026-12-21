@@ -1,0 +1,2722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cybersyn 1973 Opsroom — Interactive Archive | Hidden Tech History</title>
+  <meta name="description" content="Interactive SVG blueprint archive of Stafford Beer and Gui Bonsiepe's hexagonal Project Cybersyn operations room in Santiago, Chile (1973). Inspect the seven fiberglass swivel chairs, telex network map, and algedonic warning buttons." />
+  <meta name="author" content="Neal Frazier Tech (@1nc0gn30)" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://1nc0gn30.codeberg.page/cybersyn-opsroom" />
+
+  <!-- OpenGraph / Twitter Meta -->
+  <meta property="og:title" content="Cybersyn 1973 Opsroom — Interactive Architectural Archive" />
+  <meta property="og:description" content="Inspect Stafford Beer &amp; Gui Bonsiepe's hexagonal socialist cybernetics war room in Chile: seven fiberglass swivel chairs, the 500-telex Cybernet map, and live algedonic warning buttons." />
+  <meta property="og:url" content="https://1nc0gn30.codeberg.page/cybersyn-opsroom" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://1nc0gn30.codeberg.page/cybersyn-opsroom/preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@nealfraziertech" />
+  <meta name="twitter:creator" content="@1nc0gn30" />
+  <meta name="twitter:title" content="Cybersyn 1973 Opsroom — Interactive Archive" />
+  <meta name="twitter:description" content="Explore the 7 fiberglass swivel chairs, Cybernet telex network, and algedonic keypad of Chile's 1973 cybernetics operations room." />
+  <meta name="twitter:image" content="https://1nc0gn30.codeberg.page/cybersyn-opsroom/preview.png" />
+
+  <!-- Fonts: Syne, Space Grotesk, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Schema.org JSON-LD @graph -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Cybersyn 1973 Opsroom — Interactive Archive",
+        "url": "https://1nc0gn30.codeberg.page/cybersyn-opsroom",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web Browser",
+        "description": "Interactive SVG blueprint archive of Stafford Beer and Gui Bonsiepe's hexagonal Project Cybersyn operations room in Santiago, Chile (1973). Inspect the seven fiberglass swivel chairs, telex network map, and algedonic warning buttons.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "creator": {
+          "@type": "Person",
+          "name": "Neal Frazier",
+          "alternateName": "@1nc0gn30",
+          "url": "https://www.nealfrazier.tech/autopilot-100"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Neal Frazier Tech • NullAI Platform",
+          "url": "https://nullai.tech"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What was the Project Cybersyn Opsroom built in Chile in 1973?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Opsroom (Operations Room) was a hexagonal cybernetic command center built on Avenida Santa Maria in Santiago between 1972 and 1973. Designed by British cybernetician Stafford Beer and German industrial designer Gui Bonsiepe's INTEC team, it housed seven fiberglass swivel chairs with geometric armrest buttons instead of keyboards, surrounded by back-projected factory index screens."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How did the Cybernet telex network transmit industrial data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because Chile lacked a modern digital internet, Project Cybersyn repurposed roughly 500 existing telex machines across state-owned factories from Arica to Punta Arenas. Daily production figures were teletyped into Santiago's CORFO headquarters, processed overnight on an IBM System/360 Model 50 (and Burroughs 3500) running Cyberstride statistical software, and flagged using algedonic pain/pleasure alerts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this interactive archive free and private?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every blueprint, chair keypad simulation, telex map, and algedonic calculator runs 100% locally in your browser with zero paywalls, zero logins, and zero backend data collection."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* ============================================================
+       CYBERSYN 1973 OPSROOM — ULM SCHOOL / 1973 DRAFTING PALETTE
+       ============================================================ */
+    :root {
+      --bg-void: #12110f;
+      --bg-surface: #1a1815;
+      --bg-elevated: #23201b;
+      --bg-vellum: #f0e7d6;
+      --ink-primary: #f2eadc;
+      --ink-secondary: #b9ae9b;
+      --ink-muted: #847a6a;
+      --rule-line: #342f28;
+      --rule-bright: #4e463a;
+
+      /* Gui Bonsiepe 1973 Fiberglass & Phosphor Accents */
+      --accent-orange: #e05d2c;
+      --accent-orange-glow: rgba(224, 93, 44, 0.28);
+      --accent-amber: #e2a73d;
+      --accent-teal: #49948d;
+      --accent-teal-dim: rgba(73, 148, 141, 0.18);
+      --accent-crimson: #d1382f;
+      --accent-crimson-glow: rgba(209, 56, 47, 0.35);
+      --accent-cream: #f5eedf;
+
+      /* Typography */
+      --font-display: 'Syne', sans-serif;
+      --font-body: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --max-w: 1360px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-void);
+      color: var(--ink-primary);
+      font-family: var(--font-body);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      min-height: 100vh;
+      overflow-x: hidden;
+      background-color: var(--bg-void);
+      background-image:
+        linear-gradient(to right, rgba(242, 234, 220, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(242, 234, 220, 0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+
+    /* Subtle CRT/paper grain overlay */
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 999;
+      background: repeating-linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.06) 0px,
+        rgba(0, 0, 0, 0.06) 1px,
+        transparent 1px,
+        transparent 3px
+      );
+      opacity: 0.35;
+    }
+
+    a {
+      color: var(--accent-amber);
+      text-decoration: none;
+      transition: color 0.18s ease;
+    }
+
+    a:hover, a:focus-visible {
+      color: var(--accent-orange);
+      outline: none;
+    }
+
+    button {
+      font-family: var(--font-mono);
+      cursor: pointer;
+      color: inherit;
+      background: none;
+      border: none;
+    }
+
+    button:focus-visible, input:focus-visible, summary:focus-visible {
+      outline: 2px solid var(--accent-amber);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ============================================================
+       HEADER / ARCHIVE CONTROL STRIP
+       ============================================================ */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(18, 17, 15, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--rule-line);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 60px;
+      padding: 8px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink-primary);
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--accent-amber);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-secondary);
+      padding: 10px 12px;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid transparent;
+      border-radius: var(--radius-sm);
+    }
+
+    .nav-links a:hover {
+      color: var(--ink-primary);
+      border-color: var(--rule-bright);
+      background: var(--bg-surface);
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0 12px;
+      min-height: 36px;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border: 1px solid var(--rule-bright);
+      border-radius: 999px;
+      background: var(--bg-surface);
+      color: var(--accent-teal);
+    }
+
+    .status-pill.alert {
+      border-color: var(--accent-crimson);
+      color: #ff8c85;
+      background: rgba(209, 56, 47, 0.14);
+      animation: pulse-alert 1.1s infinite ease-in-out;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-teal);
+      box-shadow: 0 0 8px var(--accent-teal);
+    }
+
+    .status-pill.alert .status-dot {
+      background: var(--accent-crimson);
+      box-shadow: 0 0 10px var(--accent-crimson);
+    }
+
+    @keyframes pulse-alert {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.65; }
+    }
+
+    /* ============================================================
+       HERO — EDITORIAL DRAFTING SHEET
+       ============================================================ */
+    .hero {
+      padding: 42px 0 32px;
+      border-bottom: 1px solid var(--rule-line);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 28px;
+      align-items: end;
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-orange);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .eyebrow::before {
+      content: "";
+      display: inline-block;
+      width: 24px;
+      height: 2px;
+      background: var(--accent-orange);
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(2.15rem, 5vw, 4.15rem);
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      color: var(--accent-cream);
+      margin-bottom: 18px;
+    }
+
+    h1 span.accent {
+      color: var(--accent-orange);
+    }
+
+    .hero-lead {
+      font-size: clamp(1rem, 1.5vw, 1.16rem);
+      color: var(--ink-secondary);
+      max-width: 64ch;
+      margin-bottom: 24px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 0 18px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--rule-bright);
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      transition: transform 0.12s ease, background 0.18s ease, border-color 0.18s ease;
+    }
+
+    .btn:hover {
+      border-color: var(--accent-amber);
+      background: var(--bg-elevated);
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--accent-orange);
+      border-color: var(--accent-orange);
+      color: #141210;
+    }
+
+    .btn-primary:hover {
+      background: #ef6d3c;
+      border-color: #ef6d3c;
+      color: #141210;
+    }
+
+    .btn-danger {
+      background: rgba(209, 56, 47, 0.16);
+      border-color: var(--accent-crimson);
+      color: #ffb1ac;
+    }
+
+    .btn-danger:hover, .btn-danger.active {
+      background: var(--accent-crimson);
+      color: #fff;
+    }
+
+    .spec-plate {
+      background: var(--bg-surface);
+      border: 1px solid var(--rule-line);
+      border-top: 3px solid var(--accent-amber);
+      padding: 18px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+    }
+
+    .spec-plate-title {
+      color: var(--accent-amber);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.7rem;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed var(--rule-bright);
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .spec-row {
+      display: grid;
+      grid-template-columns: 118px 1fr;
+      gap: 8px;
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(52, 47, 40, 0.6);
+    }
+
+    .spec-row:last-child {
+      border-bottom: none;
+    }
+
+    .spec-key {
+      color: var(--ink-muted);
+      text-transform: uppercase;
+    }
+
+    .spec-val {
+      color: var(--ink-primary);
+      text-align: right;
+    }
+
+    /* ============================================================
+       SECTION SCAFFOLDING
+       ============================================================ */
+    section.module {
+      padding: 44px 0;
+      border-bottom: 1px solid var(--rule-line);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+
+    .section-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-teal);
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(1.5rem, 2.8vw, 2.25rem);
+      color: var(--accent-cream);
+      line-height: 1.12;
+      letter-spacing: -0.015em;
+    }
+
+    .section-desc {
+      color: var(--ink-secondary);
+      max-width: 58ch;
+      font-size: 0.96rem;
+      margin-top: 6px;
+    }
+
+    /* Control Strip */
+    .control-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .chip-btn {
+      min-height: 44px;
+      padding: 0 14px;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      background: var(--bg-surface);
+      border: 1px solid var(--rule-line);
+      border-radius: var(--radius-sm);
+      color: var(--ink-secondary);
+      transition: all 0.15s ease;
+    }
+
+    .chip-btn:hover {
+      border-color: var(--rule-bright);
+      color: var(--ink-primary);
+    }
+
+    .chip-btn.active {
+      background: var(--accent-teal-dim);
+      border-color: var(--accent-teal);
+      color: #a9e3dc;
+    }
+
+    .chip-btn.amber.active {
+      background: rgba(226, 167, 61, 0.18);
+      border-color: var(--accent-amber);
+      color: var(--accent-amber);
+    }
+
+    /* ============================================================
+       MODULE 1: HEXAGONAL OPSROOM SVG BLUEPRINT
+       ============================================================ */
+    .blueprint-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .blueprint-stage {
+      background:
+        radial-gradient(circle at 50% 50%, rgba(224, 93, 44, 0.08), transparent 68%),
+        #161411;
+      border: 1px solid var(--rule-line);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .stage-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+
+    .blueprint-svg-wrap {
+      width: 100%;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 360px;
+    }
+
+    .blueprint-svg-wrap svg {
+      width: 100%;
+      max-width: 640px;
+      height: auto;
+      display: block;
+      transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .chair-node {
+      cursor: pointer;
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .chair-node:hover .chair-shell,
+    .chair-node.selected .chair-shell {
+      stroke: var(--accent-amber);
+      stroke-width: 3;
+      filter: drop-shadow(0 0 10px rgba(224, 93, 44, 0.65));
+    }
+
+    .chair-node.selected .chair-cushion {
+      fill: var(--accent-orange);
+    }
+
+    .wall-node {
+      cursor: pointer;
+      transition: opacity 0.18s ease, stroke 0.18s ease;
+    }
+
+    .wall-node:hover rect,
+    .wall-node:hover path,
+    .wall-node.selected rect,
+    .wall-node.selected path {
+      stroke: var(--accent-amber);
+      stroke-width: 2.5;
+    }
+
+    .layer-hidden {
+      opacity: 0 !important;
+      pointer-events: none;
+    }
+
+    .dossier-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--rule-line);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .dossier-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent-orange);
+      margin-bottom: 4px;
+    }
+
+    .dossier-title {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--accent-cream);
+      margin-bottom: 8px;
+    }
+
+    .dossier-body {
+      color: var(--ink-secondary);
+      font-size: 0.94rem;
+      margin-bottom: 14px;
+    }
+
+    .dossier-specs {
+      border-top: 1px dashed var(--rule-bright);
+      padding-top: 12px;
+      display: grid;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+    }
+
+    .dossier-spec-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 1px solid rgba(52, 47, 40, 0.5);
+      padding-bottom: 6px;
+    }
+
+    .dossier-spec-item span:first-child {
+      color: var(--ink-muted);
+      text-transform: uppercase;
+    }
+
+    .dossier-spec-item span:last-child {
+      color: var(--ink-primary);
+      text-align: right;
+    }
+
+    .chair-quick-bar {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px;
+      margin-top: 12px;
+    }
+
+    .chair-quick-btn {
+      min-height: 44px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      border: 1px solid var(--rule-bright);
+      border-radius: var(--radius-sm);
+      background: var(--bg-elevated);
+      color: var(--ink-secondary);
+      transition: all 0.14s ease;
+    }
+
+    .chair-quick-btn:hover {
+      color: var(--ink-primary);
+      border-color: var(--accent-amber);
+    }
+
+    .chair-quick-btn.active {
+      background: var(--accent-orange);
+      border-color: var(--accent-orange);
+      color: #141210;
+    }
+
+    /* ============================================================
+       MODULE 2: ARMREST KEYPAD & 3-SCREEN DATAFEED
+       ============================================================ */
+    .console-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--rule-line);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .armrest-deck {
+      background: #ece2d0;
+      color: #1b1814;
+      border-radius: 14px;
+      padding: 22px;
+      border: 4px solid #3c352d;
+      box-shadow: inset 0 2px 12px rgba(0, 0, 0, 0.25);
+      margin-top: 12px;
+    }
+
+    .armrest-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #5c5142;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .geom-keys {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .geom-key {
+      min-height: 68px;
+      border-radius: 8px;
+      background: #fdf8ef;
+      border: 2px solid #2b2620;
+      box-shadow: 0 5px 0 #2b2620;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      color: #1b1814;
+      transition: transform 0.08s ease, box-shadow 0.08s ease, background 0.14s ease;
+    }
+
+    .geom-key:hover {
+      background: #fff3da;
+    }
+
+    .geom-key.pressed, .geom-key:active {
+      transform: translateY(4px);
+      box-shadow: 0 1px 0 #2b2620;
+    }
+
+    .geom-key.active {
+      background: var(--accent-orange);
+      color: #fff;
+      border-color: #1b1814;
+    }
+
+    .geom-key span.k-label {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .armrest-bottom-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr auto;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .slide-ctrl-btn {
+      min-height: 48px;
+      border-radius: 6px;
+      background: #2b2620;
+      color: #f5eedf;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      box-shadow: 0 3px 0 #000;
+    }
+
+    .slide-ctrl-btn:active {
+      transform: translateY(2px);
+      box-shadow: 0 1px 0 #000;
+    }
+
+    .algedonic-big-btn {
+      min-height: 48px;
+      padding: 0 16px;
+      border-radius: 999px;
+      background: var(--accent-crimson);
+      color: #fff;
+      border: 3px solid #1b1814;
+      box-shadow: 0 4px 0 #701914;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .algedonic-big-btn:active {
+      transform: translateY(3px);
+      box-shadow: 0 1px 0 #701914;
+    }
+
+    /* 3-Screen Datafeed */
+    .datafeed-bezel {
+      background: #100f0d;
+      border: 2px solid var(--rule-bright);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      height: 100%;
+    }
+
+    .datafeed-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--accent-amber);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border-bottom: 1px solid var(--rule-line);
+      padding-bottom: 8px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .datafeed-screens {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      flex: 1;
+    }
+
+    .proj-screen {
+      background: #1b1814;
+      border: 1px solid var(--rule-bright);
+      border-radius: 4px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .proj-screen::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 0%, rgba(226, 167, 61, 0.12), transparent 65%);
+      pointer-events: none;
+    }
+
+    .proj-screen.alert-screen {
+      border-color: var(--accent-crimson);
+      box-shadow: inset 0 0 24px rgba(209, 56, 47, 0.25);
+    }
+
+    .proj-screen-num {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--ink-muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .proj-screen-metric {
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      font-weight: 800;
+      color: var(--accent-cream);
+      line-height: 1;
+    }
+
+    .proj-screen-title {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--accent-amber);
+      text-transform: uppercase;
+    }
+
+    .proj-screen-note {
+      font-size: 0.8rem;
+      color: var(--ink-secondary);
+      line-height: 1.4;
+    }
+
+    /* ============================================================
+       MODULE 3: CHILE CYBERNET TELEX NETWORK MAP
+       ============================================================ */
+    .network-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .map-stage {
+      background: #141715;
+      border: 1px solid var(--rule-line);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .map-stage svg {
+      width: 100%;
+      height: auto;
+      max-height: 520px;
+      display: block;
+    }
+
+    .telex-node {
+      cursor: pointer;
+    }
+
+    .telex-node circle.node-ring {
+      transition: r 0.18s ease, stroke-width 0.18s ease;
+    }
+
+    .telex-node:hover circle.node-ring,
+    .telex-node.selected circle.node-ring {
+      stroke: var(--accent-amber);
+      stroke-width: 3;
+    }
+
+    .telex-line {
+      stroke-dasharray: 6 6;
+      animation: dash-flow 2.4s linear infinite;
+    }
+
+    .telex-line.strike {
+      stroke: var(--accent-crimson);
+      animation-duration: 0.75s;
+    }
+
+    @keyframes dash-flow {
+      from { stroke-dashoffset: 24; }
+      to { stroke-dashoffset: 0; }
+    }
+
+    .telex-right {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .telemetry-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .stat-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--rule-line);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+    }
+
+    .stat-label {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .stat-value {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--accent-cream);
+      margin-top: 4px;
+    }
+
+    .stat-value.warn {
+      color: var(--accent-crimson);
+    }
+
+    .stat-value.teal {
+      color: var(--accent-teal);
+    }
+
+    .telex-tape {
+      background: #100f0d;
+      border: 1px solid var(--rule-bright);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      line-height: 1.65;
+      height: 220px;
+      overflow-y: auto;
+      color: #c8beac;
+    }
+
+    .telex-line-log {
+      border-bottom: 1px dashed rgba(78, 70, 58, 0.45);
+      padding: 4px 0;
+      display: flex;
+      gap: 10px;
+    }
+
+    .telex-line-log .ts {
+      color: var(--ink-muted);
+      flex-shrink: 0;
+    }
+
+    .telex-line-log.algedonic {
+      color: #ff9c96;
+    }
+
+    .telex-line-log.ok {
+      color: #93dbd3;
+    }
+
+    /* ============================================================
+       MODULE 4: ALGEDONIC INDEX & CHECO CALCULATOR
+       ============================================================ */
+    .algedonic-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .slider-group {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 12px;
+    }
+
+    .slider-row label {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      color: var(--ink-secondary);
+      margin-bottom: 8px;
+    }
+
+    .slider-row label strong {
+      color: var(--accent-amber);
+    }
+
+    input[type="range"] {
+      width: 100%;
+      height: 10px;
+      -webkit-appearance: none;
+      appearance: none;
+      background: #2b2620;
+      border-radius: 999px;
+      outline: none;
+      cursor: pointer;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--accent-orange);
+      border: 2px solid var(--accent-cream);
+      cursor: pointer;
+    }
+
+    input[type="range"]::-moz-range-thumb {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--accent-orange);
+      border: 2px solid var(--accent-cream);
+      cursor: pointer;
+    }
+
+    .ratio-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .ratio-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--rule-bright);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      text-align: center;
+    }
+
+    .ratio-card .r-num {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--accent-cream);
+    }
+
+    .ratio-card .r-name {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-top: 4px;
+    }
+
+    .algedonic-banner {
+      border: 1px solid var(--accent-teal);
+      background: var(--accent-teal-dim);
+      color: #bcece6;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .algedonic-banner.pain {
+      border-color: var(--accent-crimson);
+      background: rgba(209, 56, 47, 0.2);
+      color: #ffc1bc;
+    }
+
+    /* ============================================================
+       MODULE 5: TIMELINE & FAQ
+       ============================================================ */
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .timeline-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--rule-line);
+      border-left: 3px solid var(--accent-amber);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+      transition: border-color 0.18s ease, transform 0.18s ease;
+    }
+
+    .timeline-card:hover {
+      border-color: var(--accent-orange);
+      transform: translateY(-2px);
+    }
+
+    .timeline-date {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--accent-orange);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 6px;
+    }
+
+    .timeline-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      color: var(--accent-cream);
+      margin-bottom: 6px;
+    }
+
+    .timeline-card p {
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    details.faq-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--rule-line);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+    }
+
+    details.faq-item summary {
+      min-height: 52px;
+      padding: 14px 18px;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.98rem;
+      color: var(--accent-cream);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    details.faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.faq-item summary::after {
+      content: "+";
+      font-family: var(--font-mono);
+      font-size: 1.2rem;
+      color: var(--accent-amber);
+    }
+
+    details.faq-item[open] summary::after {
+      content: "−";
+      color: var(--accent-orange);
+    }
+
+    details.faq-item .faq-body {
+      padding: 0 18px 16px;
+      color: var(--ink-secondary);
+      font-size: 0.92rem;
+      border-top: 1px solid var(--rule-line);
+      padding-top: 12px;
+    }
+
+    /* ============================================================
+       FOOTER
+       ============================================================ */
+    footer {
+      padding: 36px 0 48px;
+      background: #0e0d0b;
+      color: var(--ink-secondary);
+      font-size: 0.86rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .footer-links a {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      padding: 0 12px;
+      border: 1px solid var(--rule-line);
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+    }
+
+    .footer-links a:hover {
+      border-color: var(--accent-orange);
+      color: var(--accent-amber);
+    }
+
+    .footer-links a.coffee {
+      border-color: var(--accent-amber);
+      color: var(--accent-amber);
+    }
+
+    .sol-row {
+      margin-top: 14px;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      word-break: break-all;
+    }
+
+    /* ============================================================
+       RESPONSIVE BREAKPOINTS
+       ============================================================ */
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .blueprint-grid,
+      .console-grid,
+      .network-grid,
+      .algedonic-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 14px;
+      }
+
+      .hero {
+        padding: 28px 0 24px;
+      }
+
+      .datafeed-screens,
+      .telemetry-strip,
+      .ratio-cards,
+      .timeline-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .geom-keys {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .chair-quick-bar {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .armrest-bottom-row {
+        grid-template-columns: 1fr;
+      }
+
+      .spec-row {
+        grid-template-columns: 1fr;
+      }
+
+      .spec-val {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP NAVIGATION -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" role="img" aria-label="Cybersyn Hexagonal Opsroom Emblem">
+          <title>Project Cybersyn Hexagonal Emblem</title>
+          <polygon points="18,2 32,10 32,26 18,34 4,26 4,10" stroke="#e05d2c" stroke-width="2.2" fill="#1a1815" />
+          <circle cx="18" cy="18" r="5" stroke="#e2a73d" stroke-width="1.8" />
+          <line x1="18" y1="7" x2="18" y2="13" stroke="#49948d" stroke-width="1.6" />
+          <line x1="18" y1="23" x2="18" y2="29" stroke="#49948d" stroke-width="1.6" />
+          <line x1="9" y1="12" x2="14" y2="15" stroke="#49948d" stroke-width="1.6" />
+          <line x1="22" y1="21" x2="27" y2="24" stroke="#49948d" stroke-width="1.6" />
+        </svg>
+        <div>
+          <div class="brand-title">Cybersyn 1973 Opsroom</div>
+          <div class="brand-sub">Project #008 • Day 3 Autopilot 100</div>
+        </div>
+      </div>
+
+      <nav class="nav-links" aria-label="Archive sections">
+        <a href="#blueprint">Floorplan</a>
+        <a href="#armrest">Keypad</a>
+        <a href="#cybernet">Telex Map</a>
+        <a href="#algedonic">Algedonic</a>
+        <a href="#timeline">1970–73</a>
+      </nav>
+
+      <div id="global-status" class="status-pill" aria-live="polite">
+        <span class="status-dot"></span>
+        <span id="global-status-text">SANTIAGO HUB: NOMINAL</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Hidden Tech History • Avenida Santa María, Santiago</div>
+          <h1>The <span class="accent">1973</span> Socialist Cybernetics War Room</h1>
+          <p class="hero-lead">
+            Before the internet existed, Stafford Beer and Gui Bonsiepe built a hexagonal operations room in Chile wired to 500 telex machines. Inspect all seven fiberglass swivel chairs, operate the geometric armrest keypad, and trigger live algedonic warning loops directly from this architectural archive.
+          </p>
+          <div class="hero-actions">
+            <a href="#blueprint" class="btn btn-primary">Inspect Hexagonal Blueprint</a>
+            <button type="button" class="btn" id="hero-sound-toggle">Audio Buzzer: Off</button>
+            <a href="#cybernet" class="btn">Simulate 1972 Telex Strike</a>
+          </div>
+        </div>
+
+        <aside class="spec-plate" aria-label="Opsroom archival metadata">
+          <div class="spec-plate-title">
+            <span>Archival Dossier // CORFO-1973</span>
+            <span>REV 03</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Cybernetician</span>
+            <span class="spec-val">Stafford Beer (UK)</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Industrial Design</span>
+            <span class="spec-val">Gui Bonsiepe &amp; INTEC</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Geometry</span>
+            <span class="spec-val">10 m Regular Hexagon</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Seating</span>
+            <span class="spec-val">7 Swivel Fiberglass Chairs</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Mainframe</span>
+            <span class="spec-val">IBM 360/50 + B3500</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Network</span>
+            <span class="spec-val">~500 Telex Terminals</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- MODULE 1: HEXAGONAL OPSROOM SVG BLUEPRINT -->
+    <section id="blueprint" class="module">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-tag">Plate 01 // Architectural Floorplan</div>
+            <h2>Hexagonal Opsroom Blueprint</h2>
+            <p class="section-desc">
+              Click any of the seven fiberglass swivel chairs or the six perimeter wall modules to inspect its role, screen projection hardware, and ergonomic notes. Toggle drafting layers below.
+            </p>
+          </div>
+          <div class="control-bar" role="toolbar" aria-label="Blueprint layer toggles">
+            <button type="button" class="chip-btn active" data-layer="layer-furniture">Chairs</button>
+            <button type="button" class="chip-btn active" data-layer="layer-cones">Projector Cones</button>
+            <button type="button" class="chip-btn active" data-layer="layer-wiring">Telex Conduits</button>
+            <button type="button" class="chip-btn active" data-layer="layer-dims">Dimensions</button>
+            <button type="button" class="chip-btn amber" id="rotate-bp-btn">Rotate +60°</button>
+            <button type="button" class="chip-btn" id="reset-bp-btn">Reset</button>
+          </div>
+        </div>
+
+        <div class="blueprint-grid">
+          <div class="blueprint-stage">
+            <div class="stage-meta">
+              <span>Scale 1:100 // Santiago, Chile (1973)</span>
+              <span id="bp-angle-readout">Heading: 0°</span>
+            </div>
+
+            <div class="blueprint-svg-wrap">
+              <svg id="opsroom-svg" viewBox="0 0 600 540" role="img" aria-label="Interactive top-down architectural blueprint of the hexagonal Project Cybersyn Opsroom showing seven swivel chairs and six wall screens">
+                <title>Project Cybersyn Hexagonal Opsroom Floorplan</title>
+                <defs>
+                  <radialGradient id="coneGrad" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#e2a73d" stop-opacity="0.22" />
+                    <stop offset="100%" stop-color="#e2a73d" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+
+                <!-- Outer Hexagonal Shell -->
+                <polygon points="300,32 512,154 512,398 300,520 88,398 88,154" fill="#1e1b17" stroke="#5e5445" stroke-width="4" />
+                <polygon points="300,50 496,163 496,389 300,502 104,389 104,163" fill="#171411" stroke="#3a332a" stroke-width="1.5" />
+
+                <!-- Dimensions Layer -->
+                <g id="layer-dims">
+                  <line x1="88" y1="276" x2="512" y2="276" stroke="#4e463a" stroke-width="1" stroke-dasharray="4 6" />
+                  <line x1="300" y1="32" x2="300" y2="520" stroke="#4e463a" stroke-width="1" stroke-dasharray="4 6" />
+                  <text x="300" y="22" text-anchor="middle" fill="#b9ae9b" font-family="JetBrains Mono" font-size="11">10.0m INTERNAL SPAN</text>
+                  <text x="536" y="280" text-anchor="start" fill="#847a6a" font-family="JetBrains Mono" font-size="10">N→</text>
+                  <circle cx="300" cy="276" r="142" fill="none" stroke="#342f28" stroke-width="1" stroke-dasharray="3 5" />
+                </g>
+
+                <!-- Projector Cones Layer -->
+                <g id="layer-cones">
+                  <polygon points="300,66 205,230 395,230" fill="url(#coneGrad)" />
+                  <polygon points="482,175 340,210 385,320" fill="url(#coneGrad)" opacity="0.65" />
+                  <polygon points="118,175 260,210 215,320" fill="url(#coneGrad)" opacity="0.65" />
+                </g>
+
+                <!-- Underfloor Telex Conduit Layer -->
+                <g id="layer-wiring">
+                  <circle cx="300" cy="276" r="18" fill="#171411" stroke="#49948d" stroke-width="1.5" />
+                  <circle cx="300" cy="276" r="6" fill="#49948d" />
+                  <line x1="300" y1="276" x2="300" y2="68" stroke="#49948d" stroke-width="1.4" stroke-dasharray="4 4" />
+                  <line x1="300" y1="276" x2="478" y2="178" stroke="#49948d" stroke-width="1.4" stroke-dasharray="4 4" />
+                  <line x1="300" y1="276" x2="122" y2="178" stroke="#49948d" stroke-width="1.4" stroke-dasharray="4 4" />
+                  <line x1="300" y1="276" x2="300" y2="486" stroke="#d1382f" stroke-width="1.4" stroke-dasharray="3 5" />
+                </g>
+
+                <!-- 6 Perimeter Wall Modules -->
+                <g class="wall-node" data-item="wall-datafeed" tabindex="0" role="button" aria-label="Wall Module: DATAFEED 3-Screen Projection Wall">
+                  <rect x="216" y="60" width="168" height="22" rx="3" fill="#2d261e" stroke="#e2a73d" stroke-width="1.8" />
+                  <text x="300" y="75" text-anchor="middle" fill="#f5eedf" font-family="JetBrains Mono" font-size="10" font-weight="600">DATAFEED (3×)</text>
+                </g>
+
+                <g class="wall-node" data-item="wall-vsm" tabindex="0" role="button" aria-label="Wall Module: Viable System Model Panel">
+                  <path d="M 412 126 L 484 168 L 474 186 L 402 144 Z" fill="#22302e" stroke="#49948d" stroke-width="1.8" />
+                  <text x="444" y="160" text-anchor="middle" fill="#a9e3dc" font-family="JetBrains Mono" font-size="9" font-weight="600" transform="rotate(30 444 160)">VSM 1–5</text>
+                </g>
+
+                <g class="wall-node" data-item="wall-algedonic" tabindex="0" role="button" aria-label="Wall Module: Algedonic Exception Screen">
+                  <path d="M 484 374 L 412 416 L 402 398 L 474 356 Z" fill="#351d1b" stroke="#d1382f" stroke-width="1.8" />
+                  <text x="444" y="390" text-anchor="middle" fill="#ffb1ac" font-family="JetBrains Mono" font-size="9" font-weight="600" transform="rotate(-30 444 390)">ALGEDONIC</text>
+                </g>
+
+                <g class="wall-node" data-item="wall-future" tabindex="0" role="button" aria-label="Wall Module: Future / Chile Flowcharts">
+                  <path d="M 116 168 L 188 126 L 198 144 L 126 186 Z" fill="#2b261e" stroke="#e05d2c" stroke-width="1.8" />
+                  <text x="156" y="160" text-anchor="middle" fill="#f5eedf" font-family="JetBrains Mono" font-size="9" font-weight="600" transform="rotate(-30 156 160)">FUTURE / CHECO</text>
+                </g>
+
+                <g class="wall-node" data-item="wall-photolist" tabindex="0" role="button" aria-label="Wall Module: Photolist & Back-Projection Annex">
+                  <path d="M 188 416 L 116 374 L 126 356 L 198 398 Z" fill="#26231e" stroke="#847a6a" stroke-width="1.8" />
+                  <text x="156" y="390" text-anchor="middle" fill="#d3c8b6" font-family="JetBrains Mono" font-size="9" font-weight="600" transform="rotate(30 156 390)">KODAK ANNEX</text>
+                </g>
+
+                <g class="wall-node" data-item="wall-entry" tabindex="0" role="button" aria-label="Wall Module: Acoustic Sliding Entrance Door">
+                  <rect x="242" y="472" width="116" height="20" rx="3" fill="#26231e" stroke="#b9ae9b" stroke-width="1.6" stroke-dasharray="6 3" />
+                  <text x="300" y="486" text-anchor="middle" fill="#b9ae9b" font-family="JetBrains Mono" font-size="9">ENTRY DOOR</text>
+                </g>
+
+                <!-- 7 Fiberglass Swivel Chairs Layer -->
+                <g id="layer-furniture">
+                  <!-- Chair 1 (Center-Front Chair — Chair of Honor / Coordinator) -->
+                  <g class="chair-node selected" data-item="chair-1" transform="translate(300,206)" tabindex="0" role="button" aria-label="Chair 01: Coordinator Swivel Chair">
+                    <circle class="chair-shell" cx="0" cy="0" r="24" fill="#f0e7d6" stroke="#2b2620" stroke-width="2" />
+                    <circle class="chair-cushion" cx="0" cy="-2" r="14" fill="#e05d2c" />
+                    <rect x="16" y="-8" width="9" height="16" rx="2" fill="#2b2620" />
+                    <text x="0" y="3" text-anchor="middle" fill="#fff" font-family="JetBrains Mono" font-size="10" font-weight="700">01</text>
+                  </g>
+                  <!-- Chair 2 -->
+                  <g class="chair-node" data-item="chair-2" transform="translate(218,242)" tabindex="0" role="button" aria-label="Chair 02: Copper &amp; Mining Minister">
+                    <circle class="chair-shell" cx="0" cy="0" r="24" fill="#f0e7d6" stroke="#2b2620" stroke-width="2" />
+                    <circle class="chair-cushion" cx="0" cy="-2" r="14" fill="#5e5445" />
+                    <rect x="16" y="-8" width="9" height="16" rx="2" fill="#2b2620" />
+                    <text x="0" y="3" text-anchor="middle" fill="#fff" font-family="JetBrains Mono" font-size="10" font-weight="700">02</text>
+                  </g>
+                  <!-- Chair 3 -->
+                  <g class="chair-node" data-item="chair-3" transform="translate(382,242)" tabindex="0" role="button" aria-label="Chair 03: Energy &amp; Steel Delegate">
+                    <circle class="chair-shell" cx="0" cy="0" r="24" fill="#f0e7d6" stroke="#2b2620" stroke-width="2" />
+                    <circle class="chair-cushion" cx="0" cy="-2" r="14" fill="#5e5445" />
+                    <rect x="16" y="-8" width="9" height="16" rx="2" fill="#2b2620" />
+                    <text x="0" y="3" text-anchor="middle" fill="#fff" font-family="JetBrains Mono" font-size="10" font-weight="700">03</text>
+                  </g>
+                  <!-- Chair 4 -->
+                  <g class="chair-node" data-item="chair-4" transform="translate(194,328)" tabindex="0" role="button" aria-label="Chair 04: Transport &amp; Logistics">
+                    <circle class="chair-shell" cx="0" cy="0" r="24" fill="#f0e7d6" stroke="#2b2620" stroke-width="2" />
+                    <circle class="chair-cushion" cx="0" cy="-2" r="14" fill="#5e5445" />
+                    <rect x="16" y="-8" width="9" height="16" rx="2" fill="#2b2620" />
+                    <text x="0" y="3" text-anchor="middle" fill="#fff" font-family="JetBrains Mono" font-size="10" font-weight="700">04</text>
+                  </g>
+                  <!-- Chair 5 -->
+                  <g class="chair-node" data-item="chair-5" transform="translate(262,366)" tabindex="0" role="button" aria-label="Chair 05: Light Industry &amp; Textiles">
+                    <circle class="chair-shell" cx="0" cy="0" r="24" fill="#f0e7d6" stroke="#2b2620" stroke-width="2" />
+                    <circle class="chair-cushion" cx="0" cy="-2" r="14" fill="#5e5445" />
+                    <rect x="16" y="-8" width="9" height="16" rx="2" fill="#2b2620" />
+                    <text x="0" y="3" text-anchor="middle" fill="#fff" font-family="JetBrains Mono" font-size="10" font-weight="700">05</text>
+                  </g>
+                  <!-- Chair 6 -->
+                  <g class="chair-node" data-item="chair-6" transform="translate(338,366)" tabindex="0" role="button" aria-label="Chair 06: Agricultural &amp; Supply Chain">
+                    <circle class="chair-shell" cx="0" cy="0" r="24" fill="#f0e7d6" stroke="#2b2620" stroke-width="2" />
+                    <circle class="chair-cushion" cx="0" cy="-2" r="14" fill="#5e5445" />
+                    <rect x="16" y="-8" width="9" height="16" rx="2" fill="#2b2620" />
+                    <text x="0" y="3" text-anchor="middle" fill="#fff" font-family="JetBrains Mono" font-size="10" font-weight="700">06</text>
+                  </g>
+                  <!-- Chair 7 -->
+                  <g class="chair-node" data-item="chair-7" transform="translate(406,328)" tabindex="0" role="button" aria-label="Chair 07: Stafford Beer / Systems Observer">
+                    <circle class="chair-shell" cx="0" cy="0" r="24" fill="#f0e7d6" stroke="#2b2620" stroke-width="2" />
+                    <circle class="chair-cushion" cx="0" cy="-2" r="14" fill="#5e5445" />
+                    <rect x="16" y="-8" width="9" height="16" rx="2" fill="#2b2620" />
+                    <text x="0" y="3" text-anchor="middle" fill="#fff" font-family="JetBrains Mono" font-size="10" font-weight="700">07</text>
+                  </g>
+                </g>
+              </svg>
+            </div>
+
+            <div class="chair-quick-bar" aria-label="Quick select one of the 7 swivel chairs">
+              <button type="button" class="chair-quick-btn active" data-item="chair-1">C01</button>
+              <button type="button" class="chair-quick-btn" data-item="chair-2">C02</button>
+              <button type="button" class="chair-quick-btn" data-item="chair-3">C03</button>
+              <button type="button" class="chair-quick-btn" data-item="chair-4">C04</button>
+              <button type="button" class="chair-quick-btn" data-item="chair-5">C05</button>
+              <button type="button" class="chair-quick-btn" data-item="chair-6">C06</button>
+              <button type="button" class="chair-quick-btn" data-item="chair-7">C07</button>
+            </div>
+          </div>
+
+          <aside class="dossier-panel" aria-live="polite">
+            <div>
+              <div class="dossier-kicker" id="dossier-kicker">Chair 01 // Swivel Station</div>
+              <h3 class="dossier-title" id="dossier-title">Coordinator / Session Chair</h3>
+              <p class="dossier-body" id="dossier-body">
+                Positioned directly opposite the triple DATAFEED wall. Gui Bonsiepe deliberately eliminated desks, paper, and QWERTY keyboards—believing a room of seven decision-makers should debate live patterns, never hide behind typing or secretaries.
+              </p>
+              <div class="dossier-specs" id="dossier-specs"></div>
+            </div>
+
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <button type="button" class="btn btn-primary" id="focus-armrest-btn">Load Chair on Keypad →</button>
+              <button type="button" class="btn btn-danger" id="test-algedonic-btn">Send Algedonic Ping</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 2: RIGHT ARMREST GEOMETRIC KEYPAD & 3-SCREEN DATAFEED -->
+    <section id="armrest" class="module">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-tag">Plate 02 // Gui Bonsiepe Human-Machine Interface</div>
+            <h2>Right-Armrest Keypad &amp; DATAFEED Wall</h2>
+            <p class="section-desc">
+              Each fiberglass chair mounted five oversized geometric buttons on the right armrest. Press any shape below to advance the Kodak back-projection carousels across the three DATAFEED screens.
+            </p>
+          </div>
+          <div class="control-bar">
+            <span class="status-pill" id="active-chair-pill">ACTIVE: CHAIR 01</span>
+          </div>
+        </div>
+
+        <div class="console-grid">
+          <div class="card">
+            <div class="dossier-kicker">Fiberglass Shell // Right Armrest Control Pod</div>
+            <h3 style="font-family:var(--font-display); font-size:1.3rem; color:var(--accent-cream);">Zero-Keyboard Tactile Console</h3>
+            <p style="font-size:0.88rem; color:var(--ink-secondary); margin-top:4px;">
+              Built so cabinet ministers could summon national factory indices with a single thumb press. No command syntax required.
+            </p>
+
+            <div class="armrest-deck">
+              <div class="armrest-label">
+                <span>INTEC / BONSIEPE MK-I</span>
+                <span id="deck-slide-code">CAROUSEL A-01</span>
+              </div>
+
+              <div class="geom-keys" role="group" aria-label="Geometric armrest selector buttons">
+                <button type="button" class="geom-key active" data-sector="copper" aria-label="Circle Button: Copper and Mining Sector">
+                  <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="9" fill="currentColor" /></svg>
+                  <span class="k-label">Copper</span>
+                </button>
+                <button type="button" class="geom-key" data-sector="steel" aria-label="Triangle Button: Steel and Heavy Industry">
+                  <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><polygon points="13,3 23,22 3,22" fill="currentColor" /></svg>
+                  <span class="k-label">Steel</span>
+                </button>
+                <button type="button" class="geom-key" data-sector="energy" aria-label="Square Button: Energy and Hydro Grid">
+                  <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="4" y="4" width="18" height="18" fill="currentColor" /></svg>
+                  <span class="k-label">Energy</span>
+                </button>
+                <button type="button" class="geom-key" data-sector="textiles" aria-label="Diamond Button: Textiles and Consumer Goods">
+                  <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><polygon points="13,2 24,13 13,24 2,13" fill="currentColor" /></svg>
+                  <span class="k-label">Textiles</span>
+                </button>
+                <button type="button" class="geom-key" data-sector="transport" aria-label="Bar Button: Transport and Telex Freight">
+                  <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="2" y="9" width="22" height="8" rx="1" fill="currentColor" /></svg>
+                  <span class="k-label">Freight</span>
+                </button>
+              </div>
+
+              <div class="armrest-bottom-row">
+                <button type="button" class="slide-ctrl-btn" id="prev-slide-btn">◀ Prev Slide</button>
+                <button type="button" class="slide-ctrl-btn" id="next-slide-btn">Next Slide ▶</button>
+                <button type="button" class="algedonic-big-btn" id="armrest-alert-btn">Algedonic!</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="datafeed-bezel" aria-live="polite">
+            <div class="datafeed-header">
+              <span id="df-sector-label">SECTOR: CODELCO / COPPER</span>
+              <span id="df-slide-index">FRAME 1 / 2</span>
+            </div>
+
+            <div class="datafeed-screens" id="datafeed-screens"></div>
+
+            <div style="font-family:var(--font-mono); font-size:0.74rem; color:var(--ink-muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+              <span>Projectors: 3× Kodak Ektagraphic Rear-Screen</span>
+              <span id="df-last-cmd">Last input: INIT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 3: CHILE CYBERNET TELEX NETWORK MAP -->
+    <section id="cybernet" class="module">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-tag">Plate 03 // Cybernet National Telemetry</div>
+            <h2>1973 Telex Network Map (Chile)</h2>
+            <p class="section-desc">
+              A longitudinal schematic of the 500-machine telex backbone linking northern copper mines to Santiago's CORFO mainframe. Click any node to inspect its factory feed, or trigger the <strong>October 1972 Truckers' Strike</strong> simulation to watch real-time rerouting.
+            </p>
+          </div>
+          <div class="control-bar">
+            <button type="button" class="btn btn-danger" id="strike-toggle-btn">Simulate 1972 Strike (El Paro)</button>
+            <button type="button" class="btn" id="emit-telex-btn">Transmit Daily Telex</button>
+          </div>
+        </div>
+
+        <div class="network-grid">
+          <div class="map-stage">
+            <div class="stage-meta">
+              <span>Arica (18°S) → Punta Arenas (53°S)</span>
+              <span id="net-mode-badge">Mode: Peacetime Feed</span>
+            </div>
+
+            <svg id="chile-svg" viewBox="0 0 360 540" role="img" aria-label="Interactive stylized map of Chile showing the Project Cybersyn telex network nodes from Arica to Punta Arenas">
+              <title>Chile Cybernet Telex Network Map</title>
+              <!-- Stylized Chile Landmass Spine -->
+              <path d="M 155,18 L 195,28 L 210,70 L 200,140 L 185,215 L 188,280 L 175,350 L 160,420 L 172,480 L 152,522 L 130,505 L 136,440 L 142,360 L 148,290 L 158,215 L 162,140 L 150,70 Z"
+                    fill="#1f2523" stroke="#3c4a46" stroke-width="2" />
+              <text x="58" y="34" fill="#6f7e79" font-family="JetBrains Mono" font-size="10">PACIFIC OCEAN</text>
+              <text x="235" y="135" fill="#6f7e79" font-family="JetBrains Mono" font-size="10">ANDES</text>
+
+              <!-- Telex Links to Santiago (174,240) -->
+              <g id="telex-links">
+                <line class="telex-line" x1="176" y1="38" x2="174" y2="240" stroke="#49948d" stroke-width="1.8" />
+                <line class="telex-line" x1="190" y1="88" x2="174" y2="240" stroke="#49948d" stroke-width="2" />
+                <line class="telex-line" x1="176" y1="158" x2="174" y2="240" stroke="#49948d" stroke-width="1.8" />
+                <line class="telex-line" x1="152" y1="224" x2="174" y2="240" stroke="#e2a73d" stroke-width="1.8" />
+                <line class="telex-line" x1="164" y1="312" x2="174" y2="240" stroke="#49948d" stroke-width="2" />
+                <line class="telex-line" x1="152" y1="382" x2="174" y2="240" stroke="#49948d" stroke-width="1.8" />
+                <line class="telex-line" x1="154" y1="496" x2="174" y2="240" stroke="#49948d" stroke-width="1.8" />
+              </g>
+
+              <!-- Clickable Nodes -->
+              <g class="telex-node" data-node="arica" transform="translate(176,38)" tabindex="0" role="button" aria-label="Telex Node: Arica">
+                <circle class="node-ring" r="10" fill="#141715" stroke="#49948d" stroke-width="2" />
+                <circle r="4" fill="#49948d" />
+                <text x="18" y="4" fill="#f2eadc" font-family="JetBrains Mono" font-size="11">Arica (28 telex)</text>
+              </g>
+              <g class="telex-node" data-node="chuqui" transform="translate(190,88)" tabindex="0" role="button" aria-label="Telex Node: Chuquicamata Copper">
+                <circle class="node-ring" r="11" fill="#141715" stroke="#e05d2c" stroke-width="2" />
+                <circle r="4.5" fill="#e05d2c" />
+                <text x="18" y="4" fill="#f2eadc" font-family="JetBrains Mono" font-size="11">Chuquicamata (Cu)</text>
+              </g>
+              <g class="telex-node" data-node="antofa" transform="translate(176,158)" tabindex="0" role="button" aria-label="Telex Node: Antofagasta">
+                <circle class="node-ring" r="9" fill="#141715" stroke="#49948d" stroke-width="2" />
+                <circle r="3.8" fill="#49948d" />
+                <text x="18" y="4" fill="#f2eadc" font-family="JetBrains Mono" font-size="11">Antofagasta Port</text>
+              </g>
+              <g class="telex-node" data-node="valpo" transform="translate(152,224)" tabindex="0" role="button" aria-label="Telex Node: Valparaiso">
+                <circle class="node-ring" r="9" fill="#141715" stroke="#e2a73d" stroke-width="2" />
+                <circle r="3.8" fill="#e2a73d" />
+                <text x="-118" y="4" fill="#f2eadc" font-family="JetBrains Mono" font-size="11">Valparaíso</text>
+              </g>
+              <g class="telex-node selected" data-node="santiago" transform="translate(174,240)" tabindex="0" role="button" aria-label="Telex Hub: Santiago CORFO Mainframe">
+                <circle class="node-ring" r="14" fill="#2b1e16" stroke="#e2a73d" stroke-width="2.5" />
+                <circle r="6" fill="#e05d2c" />
+                <text x="20" y="4" fill="#e2a73d" font-family="JetBrains Mono" font-size="12" font-weight="700">SANTIAGO (HUB)</text>
+              </g>
+              <g class="telex-node" data-node="concepcion" transform="translate(164,312)" tabindex="0" role="button" aria-label="Telex Node: Concepcion / Huachipato Steel">
+                <circle class="node-ring" r="11" fill="#141715" stroke="#49948d" stroke-width="2" />
+                <circle r="4.5" fill="#49948d" />
+                <text x="18" y="4" fill="#f2eadc" font-family="JetBrains Mono" font-size="11">Concepción / CAP</text>
+              </g>
+              <g class="telex-node" data-node="pmontt" transform="translate(152,382)" tabindex="0" role="button" aria-label="Telex Node: Puerto Montt">
+                <circle class="node-ring" r="9" fill="#141715" stroke="#49948d" stroke-width="2" />
+                <circle r="3.8" fill="#49948d" />
+                <text x="18" y="4" fill="#f2eadc" font-family="JetBrains Mono" font-size="11">Puerto Montt</text>
+              </g>
+              <g class="telex-node" data-node="parenas" transform="translate(154,496)" tabindex="0" role="button" aria-label="Telex Node: Punta Arenas">
+                <circle class="node-ring" r="9" fill="#141715" stroke="#49948d" stroke-width="2" />
+                <circle r="3.8" fill="#49948d" />
+                <text x="18" y="4" fill="#f2eadc" font-family="JetBrains Mono" font-size="11">Punta Arenas</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="telex-right">
+            <div class="telemetry-strip">
+              <div class="stat-box">
+                <div class="stat-label">Active Telexes</div>
+                <div class="stat-value teal" id="stat-telex">492</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-label">Daily Messages</div>
+                <div class="stat-value" id="stat-msgs">1,840</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-label">Cycle Delay</div>
+                <div class="stat-value" id="stat-latency">24h</div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="dossier-kicker" id="node-kicker">Hub Node // Central Mainframe</div>
+              <h3 id="node-title" style="font-family:var(--font-display); font-size:1.3rem; color:var(--accent-cream); margin-bottom:6px;">Santiago — CORFO IBM 360/50</h3>
+              <p id="node-desc" style="font-size:0.9rem; color:var(--ink-secondary);">
+                Central switching room receiving daily 17:00 telex batch reports from state enterprises across Chile. Processed overnight by Cyberstride software using Bayesian filtering to flag only statistically meaningful deviations.
+              </p>
+            </div>
+
+            <div>
+              <div class="stage-meta">
+                <span>Live Decoded Telex Tape</span>
+                <button type="button" class="chip-btn" id="clear-tape-btn" style="min-height:36px; padding:0 10px;">Clear Tape</button>
+              </div>
+              <div class="telex-tape" id="telex-tape" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 4: ALGEDONIC INDEX & CHECO CALCULATOR -->
+    <section id="algedonic" class="module">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-tag">Plate 04 // Beer's Three-Capacity Index</div>
+            <h2>Algedonic Warning Calculator</h2>
+            <p class="section-desc">
+              Stafford Beer tracked every factory using three numbers: <strong>Actual</strong> output, current <strong>Capability</strong>, and theoretical <strong>Potentiality</strong>. Adjust the sliders below—when Achievement drops beneath 0.72, the algedonic bypass signal fires directly to System 5.
+            </p>
+          </div>
+        </div>
+
+        <div class="algedonic-grid">
+          <div class="card">
+            <div class="dossier-kicker">Live Parameter Input</div>
+            <h3 style="font-family:var(--font-display); font-size:1.25rem; color:var(--accent-cream);">Factory Telemetry Indices</h3>
+
+            <div class="slider-group">
+              <div class="slider-row">
+                <label for="slider-actual">
+                  <span>Actual Output (Units/Day)</span>
+                  <strong id="val-actual">780</strong>
+                </label>
+                <input id="slider-actual" type="range" min="200" max="1200" step="10" value="780" />
+              </div>
+
+              <div class="slider-row">
+                <label for="slider-cap">
+                  <span>Current Capability (Existing Plant)</span>
+                  <strong id="val-cap">950</strong>
+                </label>
+                <input id="slider-cap" type="range" min="400" max="1200" step="10" value="950" />
+              </div>
+
+              <div class="slider-row">
+                <label for="slider-pot">
+                  <span>Potentiality (Max Optimized)</span>
+                  <strong id="val-pot">1180</strong>
+                </label>
+                <input id="slider-pot" type="range" min="600" max="1500" step="10" value="1180" />
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
+            <div>
+              <div class="dossier-kicker">Computed Cyberstride Ratios</div>
+              <h3 style="font-family:var(--font-display); font-size:1.25rem; color:var(--accent-cream); margin-bottom:14px;">System 3–5 Diagnostic Readout</h3>
+
+              <div class="ratio-cards">
+                <div class="ratio-card">
+                  <div class="r-num" id="ratio-ach">0.82</div>
+                  <div class="r-name">Productivity (Act/Cap)</div>
+                </div>
+                <div class="ratio-card">
+                  <div class="r-num" id="ratio-lat">0.81</div>
+                  <div class="r-name">Latency (Cap/Pot)</div>
+                </div>
+                <div class="ratio-card">
+                  <div class="r-num" id="ratio-perf">0.66</div>
+                  <div class="r-name">Performance (Act/Pot)</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="algedonic-banner" id="algedonic-banner" role="status" aria-live="polite">
+              <span id="algedonic-msg">PLEASURE SIGNAL: Plant operating within viable equilibrium.</span>
+              <span id="algedonic-code">STATE: S3-OK</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 5: TIMELINE & ARCHIVAL FAQ -->
+    <section id="timeline" class="module">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-tag">Plate 05 // Historical Sequence</div>
+            <h2>Chronology: 1970 – September 1973</h2>
+          </div>
+        </div>
+
+        <div class="timeline-grid">
+          <article class="timeline-card">
+            <div class="timeline-date">Nov 1970</div>
+            <h3>Unidad Popular Elected</h3>
+            <p>Salvador Allende takes office and nationalizes major copper, coal, and steel enterprises, creating an unprecedented real-time coordination problem for CORFO.</p>
+          </article>
+          <article class="timeline-card">
+            <div class="timeline-date">Nov 1971</div>
+            <h3>Stafford Beer Arrives</h3>
+            <p>Invited by 28-year-old Fernando Flores, Stafford Beer sketches the four-part architecture (Cybernet, Cyberstride, CHECO, Opsroom) in Santiago in just ten days.</p>
+          </article>
+          <article class="timeline-card">
+            <div class="timeline-date">Mar 1972</div>
+            <h3>Cybernet Goes Live</h3>
+            <p>Roughly 500 surplus telex machines are deployed across factories from Arica to Punta Arenas, sending daily indices to Santiago's IBM 360/50 mainframe.</p>
+          </article>
+          <article class="timeline-card">
+            <div class="timeline-date">Oct 1972</div>
+            <h3>The Truckers' Strike</h3>
+            <p>During the CIA-backed Gremio strike blocking highways, Cybersyn's telex network routes around shortages using roughly 200 loyal trucks to keep Santiago supplied.</p>
+          </article>
+          <article class="timeline-card">
+            <div class="timeline-date">Dec 1972</div>
+            <h3>Hexagonal Opsroom Built</h3>
+            <p>Gui Bonsiepe's INTEC design group completes the prototype room with seven tulip-base fiberglass swivel chairs and geometric rear-projection control pods.</p>
+          </article>
+          <article class="timeline-card">
+            <div class="timeline-date">Sep 11, 1973</div>
+            <h3>Coup &amp; Dismantling</h3>
+            <p>Following the military coup against Allende, the Opsroom is ordered destroyed. One prototype room was never deployed at La Moneda Palace.</p>
+          </article>
+        </div>
+
+        <div style="margin-top:40px;">
+          <div class="section-tag">Archival Reference</div>
+          <h2 style="margin-bottom:14px;">Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>Why were there no keyboards in the 1973 Opsroom?</summary>
+              <div class="faq-body">
+                Stafford Beer believed typing was a low-status clerical barrier that would cause senior ministers to delegate control to assistants. Gui Bonsiepe replaced keyboards with oversized geometric buttons (circle, triangle, square, diamond, bar) molded straight into the right armrest of each fiberglass chair.
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>What does the word "algedonic" mean?</summary>
+              <div class="faq-body">
+                Coined by Stafford Beer from Greek <em>algos</em> (pain) and <em>hedone</em> (pleasure), an algedonic signal is an automatic emergency bypass alert. When a factory's statistical index breached acceptable bounds for too long without local correction, the alert jumped directly to top-level coordinators.
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>How does this interactive archive work without a backend?</summary>
+              <div class="faq-body">
+                Every SVG blueprint, layer toggle, armrest slide carousel, Chile telex simulation, and Cyberstride ratio calculator runs 100% locally in your browser using pure HTML, CSS Grid, SVG, and vanilla JavaScript. There are zero paywalls, zero logins, and zero external APIs.
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <p style="font-weight:600; color:var(--accent-cream); margin-bottom:6px;">
+            Engineered by Neal Frazier Tech (@1nc0gn30) • NullAI Platform
+          </p>
+          <p style="color:var(--ink-muted); max-width:56ch;">
+            Project #008 — Cybersyn 1973 Opsroom. Day 3 of 100 Websites in 30 Days: AI Autopilot Edition. 100% free, open-access static archive.
+          </p>
+          <div class="sol-row">
+            Solana Tip: GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a href="https://www.nealfrazier.tech/autopilot-100" target="_blank" rel="noopener">Autopilot 100 Hub</a>
+          <a href="https://x.com/nealfraziertech" target="_blank" rel="noopener">X / @nealfraziertech</a>
+          <a href="https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X" target="_blank" rel="noopener" class="coffee">☕ Buy Us a Coffee</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ============================================================
+         1. ARCHIVE DATA — 7 CHAIRS + 6 PERIMETER WALL MODULES
+         ============================================================ */
+      const BLUEPRINT_ITEMS = {
+        'chair-1': {
+          kicker: 'Chair 01 // Swivel Station',
+          title: 'Coordinator / Session Chair',
+          body: 'Positioned directly opposite the triple DATAFEED wall. Gui Bonsiepe deliberately eliminated desks, paper, and QWERTY keyboards—believing seven decision-makers should debate live patterns, never hide behind typing.',
+          sector: 'copper',
+          specs: [
+            ['Shell Material', 'Molded Fiberglass (White/Orange)'],
+            ['Base', 'Cast Aluminum Tulip Swivel'],
+            ['Armrest Pod', '5 Geometric Buttons + Slide Nav'],
+            ['Primary View', 'DATAFEED Center Screen']
+          ]
+        },
+        'chair-2': {
+          kicker: 'Chair 02 // Swivel Station',
+          title: 'Copper & Mining Delegate',
+          body: 'Tracks CODELCO extraction indices from Chuquicamata, El Teniente, and El Salvador—representing over 70% of Chile’s 1973 foreign export earnings.',
+          sector: 'copper',
+          specs: [
+            ['Primary Sector', 'CODELCO / Copper Extraction'],
+            ['Key Feed', 'Chuquicamata Daily Ore Tonnage'],
+            ['Telex Region', 'North Zone (II / III)'],
+            ['Alert Line', 'High-Priority Algedonic']
+          ]
+        },
+        'chair-3': {
+          kicker: 'Chair 03 // Swivel Station',
+          title: 'Energy & Heavy Industry',
+          body: 'Monitors ENDESA hydroelectric output and Huachipato steel furnaces (CAP). Coordinates load balancing across the central interconnected grid.',
+          sector: 'energy',
+          specs: [
+            ['Primary Sector', 'ENDESA & CAP Steel'],
+            ['Key Feed', 'MW Peak Demand vs Reserve'],
+            ['Telex Region', 'Central-South Grid'],
+            ['Alert Line', 'Grid Frequency Deviation']
+          ]
+        },
+        'chair-4': {
+          kicker: 'Chair 04 // Swivel Station',
+          title: 'Transport & Logistics',
+          body: 'Critical during the October 1972 Truckers’ Strike (El Paro). Used incoming telex reports to dispatch loyal trucks along open rail-road transfer corridors.',
+          sector: 'transport',
+          specs: [
+            ['Primary Sector', 'Freight, Ports & Rail'],
+            ['Key Feed', 'Valparaíso Tonnage & Truck Fleet'],
+            ['Telex Region', 'National Corridor'],
+            ['Historical Peak', '2,000+ msg/day (Oct 1972)']
+          ]
+        },
+        'chair-5': {
+          kicker: 'Chair 05 // Swivel Station',
+          title: 'Light Industry & Textiles',
+          body: 'Covers consumer goods plants including Sumar, Yarur, and Hirmas textiles—ensuring raw cotton and dye inventories kept looms running without bottlenecks.',
+          sector: 'textiles',
+          specs: [
+            ['Primary Sector', 'Textiles & Consumer Goods'],
+            ['Key Feed', 'Spindle Uptime & Raw Stock'],
+            ['Telex Region', 'Santiago Metropolitan'],
+            ['Alert Line', 'Stockout < 7 Days']
+          ]
+        },
+        'chair-6': {
+          kicker: 'Chair 06 // Swivel Station',
+          title: 'Steel & Construction Materials',
+          body: 'Supervises cement, timber, and structural steel supply for national housing initiatives. Cross-checks plant capacity against daily transport availability.',
+          sector: 'steel',
+          specs: [
+            ['Primary Sector', 'Huachipato Steel & Cement'],
+            ['Key Feed', 'Blast Furnace Output Index'],
+            ['Telex Region', 'Biobío / Concepción'],
+            ['Alert Line', 'Furnace Downtime Flag']
+          ]
+        },
+        'chair-7': {
+          kicker: 'Chair 07 // Swivel Station',
+          title: 'Stafford Beer / Systems Observer',
+          body: 'The seventh seat allowed cyberneticians or visiting engineers to observe group decision dynamics without interrupting the six operational delegates.',
+          sector: 'copper',
+          specs: [
+            ['Role', 'Viable System Model Advisor'],
+            ['Key Tool', 'VSM Panel + Algedonic Screen'],
+            ['Ergonomics', '360° Full-Arc Swivel'],
+            ['Design Note', 'Zero-Paper Mandate']
+          ]
+        },
+        'wall-datafeed': {
+          kicker: 'Perimeter Wall 01 // Primary Display',
+          title: 'DATAFEED Triple-Screen Wall',
+          body: 'Three large translucent screens back-projected by Kodak Ektagraphic carousel projectors hidden behind the wall. Displayed factory indices, trend charts, and raw photo-slides controlled from any chair armrest.',
+          sector: 'copper',
+          specs: [
+            ['Resolution', '35mm Slide Optics (Analog)'],
+            ['Switching', 'Solenoid Relay Matrix'],
+            ['Operator Speed', '< 2 Seconds / Frame'],
+            ['Room Lighting', 'Dimmed Warm Ambient']
+          ]
+        },
+        'wall-vsm': {
+          kicker: 'Perimeter Wall 02 // Theory Map',
+          title: 'Viable System Model (VSM 1–5)',
+          body: 'An illuminated architectural diagram representing Stafford Beer’s recursive model of living organizations: Operations (S1), Coordination (S2), Control (S3), Intelligence (S4), and Policy (S5).',
+          sector: 'energy',
+          specs: [
+            ['Levels', '5 Recursive Sub-Systems'],
+            ['Channels', 'Homeostatic Feedback Loops'],
+            ['Bypass', 'Algedonic Pain/Pleasure Path'],
+            ['Inspiration', 'Human Central Nervous System']
+          ]
+        },
+        'wall-algedonic': {
+          kicker: 'Perimeter Wall 03 // Exception Board',
+          title: 'Algedonic Warning Display',
+          body: 'Instead of drowning ministers in routine reports, this screen stayed quiet until a plant index crossed a statistical danger threshold—flashing the affected enterprise in pulsing crimson.',
+          sector: 'transport',
+          specs: [
+            ['Trigger', 'Cyberstride Bayesian Drift'],
+            ['Escalation', 'Auto-Notify After 4 Cycles'],
+            ['Signal Type', 'Pain (Red) / Pleasure (Teal)'],
+            ['Design Goal', 'Eliminate Information Overload']
+          ]
+        },
+        'wall-future': {
+          kicker: 'Perimeter Wall 04 // Simulation',
+          title: 'FUTURE / CHECO Simulator Wall',
+          body: 'Reserved for outputs of CHECO (CHilean ECOnomic simulator), allowing delegates to test "what-if" scenarios for investment, inflation, and national energy capacity.',
+          sector: 'steel',
+          specs: [
+            ['Software', 'DYNAMO System Dynamics'],
+            ['Horizon', '10-Year Forward Projection'],
+            ['Engine', 'Burroughs 3500 / IBM 360'],
+            ['Status (1973)', 'Prototype Operational']
+          ]
+        },
+        'wall-photolist': {
+          kicker: 'Perimeter Wall 05 // Backstage',
+          title: 'Kodak Projector Annex',
+          body: 'Concealed behind the hexagonal paneling, technicians loaded freshly photographed index slides into rotary carousels every morning—an analog equivalent of dynamic web tiles.',
+          sector: 'textiles',
+          specs: [
+            ['Optics', 'Kodak Ektagraphic Carousels'],
+            ['Capacity', '80 Slides per Magazine'],
+            ['Slide Artist', 'Pepa Foncea & Graphic Team'],
+            ['Heat Control', 'Forced Air Acoustic Vent']
+          ]
+        },
+        'wall-entry': {
+          kicker: 'Perimeter Wall 06 // Threshold',
+          title: 'Acoustic Sliding Door',
+          body: 'A curved sliding entrance isolating the Opsroom from Santiago street noise. Once closed, the room functioned as a calm decision-making sanctuary modeled on the human brain.',
+          sector: 'copper',
+          specs: [
+            ['Width', '1.4m Single Pocket'],
+            ['Finish', 'Brushed Wood & Wool Felt'],
+            ['Acoustics', 'Low-Reverb Hexagonal Shell'],
+            ['Location', 'Av. Santa María, Santiago']
+          ]
+        }
+      };
+
+      /* ============================================================
+         2. DATAFEED SECTORS & SLIDE FRAMES
+         ============================================================ */
+      const SECTOR_SLIDES = {
+        copper: {
+          label: 'CODELCO / COPPER',
+          code: 'CAROUSEL A-01',
+          frames: [
+            [
+              { num: 'SCREEN 01', metric: '0.94', title: 'Chuquicamata Cu', note: 'Daily blister copper extraction vs planned capability index.', alert: false },
+              { num: 'SCREEN 02', metric: '0.88', title: 'El Teniente Ore', note: 'Underground haulage steady; conveyor belt repair queued.', alert: false },
+              { num: 'SCREEN 03', metric: '71%', title: 'Export Share', note: 'Copper accounts for 71% of hard-currency import budget.', alert: false }
+            ],
+            [
+              { num: 'SCREEN 01', metric: '0.79', title: 'Smelter Reserve', note: 'Furnace #2 running near thermal ceiling on shift B.', alert: true },
+              { num: 'SCREEN 02', metric: '14d', title: 'Port Inventory', note: 'Antofagasta stockpile ready for outbound maritime vessels.', alert: false },
+              { num: 'SCREEN 03', metric: '18.2k', title: 'Telex Packets', note: 'Cumulative copper sector transmissions this month.', alert: false }
+            ]
+          ]
+        },
+        steel: {
+          label: 'CAP / HUACHIPATO STEEL',
+          code: 'CAROUSEL B-02',
+          frames: [
+            [
+              { num: 'SCREEN 01', metric: '0.83', title: 'Blast Furnace #1', note: 'Hot-metal tonnage nominal; coking coal buffer at 11 days.', alert: false },
+              { num: 'SCREEN 02', metric: '0.74', title: 'Rolling Mill B', note: 'Minor downtime logged on shear roller assembly.', alert: false },
+              { num: 'SCREEN 03', metric: '420t', title: 'Daily Plate', note: 'Allocated to public housing & rail carriage fabrication.', alert: false }
+            ],
+            [
+              { num: 'SCREEN 01', metric: '0.67', title: 'Algedonic Watch', note: 'Refractory brick shipment delayed south of Rancagua.', alert: true },
+              { num: 'SCREEN 02', metric: '0.89', title: 'Iron Ore Feed', note: 'Northern pellet supply arriving via coastal freighter.', alert: false },
+              { num: 'SCREEN 03', metric: '92%', title: 'Crew Staffing', note: 'Full three-shift rotation active at Concepción.', alert: false }
+            ]
+          ]
+        },
+        energy: {
+          label: 'ENDESA / HYDRO GRID',
+          code: 'CAROUSEL C-03',
+          frames: [
+            [
+              { num: 'SCREEN 01', metric: '1,140', title: 'MW Generation', note: 'Central interconnected hydro-grid holding 50.0 Hz.', alert: false },
+              { num: 'SCREEN 02', metric: '86%', title: 'Reservoir Level', note: 'Andean snowmelt inflows tracking seasonal median.', alert: false },
+              { num: 'SCREEN 03', metric: '0.91', title: 'Distribution', note: 'Santiago industrial feeder voltage within ±1.5%.', alert: false }
+            ],
+            [
+              { num: 'SCREEN 01', metric: '19:00', title: 'Peak Warning', note: 'Evening residential surge forecast at +11% load.', alert: false },
+              { num: 'SCREEN 02', metric: '0.70', title: 'Fuel Oil Backup', note: 'Thermal plant reserve dips toward algedonic floor.', alert: true },
+              { num: 'SCREEN 03', metric: '220kV', title: 'Trunk Lines', note: 'All high-voltage towers reporting clear telemetry.', alert: false }
+            ]
+          ]
+        },
+        textiles: {
+          label: 'TEXTILES & CONSUMER',
+          code: 'CAROUSEL D-04',
+          frames: [
+            [
+              { num: 'SCREEN 01', metric: '0.81', title: 'Sumar Looms', note: 'Active cotton weave units operating across two shifts.', alert: false },
+              { num: 'SCREEN 02', metric: '0.76', title: 'Yarur Finishing', note: 'Dye vat pressure steady; packing crate surplus available.', alert: false },
+              { num: 'SCREEN 03', metric: '9.4d', title: 'Yarn Stock', note: 'Raw spool inventory above critical threshold.', alert: false }
+            ],
+            [
+              { num: 'SCREEN 01', metric: '0.64', title: 'Part Shortage', note: 'Imported shuttle springs flagged for local machining.', alert: true },
+              { num: 'SCREEN 02', metric: '0.85', title: 'Distribution', note: 'Neighborhood supply depots restocked via evening vans.', alert: false },
+              { num: 'SCREEN 03', metric: '3,410', title: 'Daily Bolts', note: 'Combined finished cloth meters dispatched from hub.', alert: false }
+            ]
+          ]
+        },
+        transport: {
+          label: 'FREIGHT & TELEX LOGISTICS',
+          code: 'CAROUSEL E-05',
+          frames: [
+            [
+              { num: 'SCREEN 01', metric: '208', title: 'Active Trucks', note: 'State-coordinated fleet moving food & fuel corridors.', alert: false },
+              { num: 'SCREEN 02', metric: '0.92', title: 'Rail Trunk', note: 'Longitudinal north-south freight line running on schedule.', alert: false },
+              { num: 'SCREEN 03', metric: '492', title: 'Telex Links', note: 'Live factory terminals reporting daily before 17:00.', alert: false }
+            ],
+            [
+              { num: 'SCREEN 01', metric: '0.58', title: 'Highway Block', note: 'Route 5 south restricted near Curicó; reroute via rail.', alert: true },
+              { num: 'SCREEN 02', metric: '1.8k', title: 'Msg / Day', note: 'Telex switching queue operating at peak strike load.', alert: true },
+              { num: 'SCREEN 03', metric: 'Valpo', title: 'Port Clearance', note: 'Grain offloading accelerated using night cranes.', alert: false }
+            ]
+          ]
+        }
+      };
+
+      /* ============================================================
+         3. CHILE TELEX NODES
+         ============================================================ */
+      const TELEX_NODES = {
+        arica: {
+          kicker: 'North Terminal // Region I',
+          title: 'Arica — Border & Electronics Zone',
+          desc: '28 telex machines relaying assembly plant indices, northern customs manifests, and coastal cargo tonnage to Santiago.'
+        },
+        chuqui: {
+          kicker: 'Mining Core // CODELCO',
+          title: 'Chuquicamata — Open-Pit Copper',
+          desc: 'Highest-priority production node in the entire Cybernet network. Transmits ore grade, concentrator uptime, and blister copper output.'
+        },
+        antofa: {
+          kicker: 'Maritime Export // North',
+          title: 'Antofagasta — Copper Export Port',
+          desc: 'Tracks ship berthing delays, dock crane utilization, and rail-to-port copper ingot stockpiles.'
+        },
+        valpo: {
+          kicker: 'Maritime Import // Central',
+          title: 'Valparaíso — Primary Import Harbor',
+          desc: 'Coordinates incoming wheat, machinery spares, and industrial chemicals bound for Santiago and Concepción.'
+        },
+        santiago: {
+          kicker: 'Hub Node // Central Mainframe',
+          title: 'Santiago — CORFO IBM 360/50',
+          desc: 'Central switching room receiving daily 17:00 telex batch reports from state enterprises across Chile. Processed overnight by Cyberstride software using Bayesian filtering.'
+        },
+        concepcion: {
+          kicker: 'Heavy Industry // Biobío',
+          title: 'Concepción — Huachipato Steel (CAP)',
+          desc: 'Steel blast furnaces, coal mines, and petroleum refinery telemetry fed into Santiago every evening.'
+        },
+        pmontt: {
+          kicker: 'Southern Hub // Region X',
+          title: 'Puerto Montt — Timber & Maritime',
+          desc: 'Gateway for southern forestry, fishing, and island ferry supply routes linked via resilient microwave-telex relays.'
+        },
+        parenas: {
+          kicker: 'Austral Terminal // 53°S',
+          title: 'Punta Arenas — ENAP Petroleum',
+          desc: 'Southernmost link in the Cybernet spine, monitoring oil/gas extraction across the Strait of Magellan.'
+        }
+      };
+
+      /* ============================================================
+         STATE
+         ============================================================ */
+      let state = {
+        selectedItem: 'chair-1',
+        rotationDeg: 0,
+        sector: 'copper',
+        slideIdx: 0,
+        strikeMode: false,
+        audioEnabled: false,
+        alertTimeout: null
+      };
+
+      /* ============================================================
+         OPTIONAL WEB AUDIO 1973 ELECTRO-MECHANICAL BUZZER
+         ============================================================ */
+      function playAlgedonicTone(isPain) {
+        if (!state.audioEnabled) return;
+        try {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtx) return;
+          const ctx = new AudioCtx();
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = isPain ? 'sawtooth' : 'sine';
+          osc.frequency.setValueAtTime(isPain ? 240 : 520, ctx.currentTime);
+          if (isPain) {
+            osc.frequency.setValueAtTime(185, ctx.currentTime + 0.14);
+          }
+          gain.gain.setValueAtTime(0.08, ctx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.34);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start();
+          osc.stop(ctx.currentTime + 0.35);
+        } catch (err) {
+          // Audio blocked or unsupported
+        }
+      }
+
+      const soundToggleBtn = document.getElementById('hero-sound-toggle');
+      soundToggleBtn.addEventListener('click', function () {
+        state.audioEnabled = !state.audioEnabled;
+        soundToggleBtn.textContent = 'Audio Buzzer: ' + (state.audioEnabled ? 'On' : 'Off');
+        if (state.audioEnabled) playAlgedonicTone(false);
+      });
+
+      /* ============================================================
+         MODULE 1: BLUEPRINT SELECTION & LAYER CONTROLS
+         ============================================================ */
+      const opsroomSvg = document.getElementById('opsroom-svg');
+      const bpAngleReadout = document.getElementById('bp-angle-readout');
+      const dossierKicker = document.getElementById('dossier-kicker');
+      const dossierTitle = document.getElementById('dossier-title');
+      const dossierBody = document.getElementById('dossier-body');
+      const dossierSpecs = document.getElementById('dossier-specs');
+      const activeChairPill = document.getElementById('active-chair-pill');
+
+      function selectBlueprintItem(id) {
+        const item = BLUEPRINT_ITEMS[id];
+        if (!item) return;
+        state.selectedItem = id;
+
+        document.querySelectorAll('.chair-node, .wall-node, .chair-quick-btn').forEach(el => {
+          el.classList.toggle('selected', el.dataset.item === id);
+          el.classList.toggle('active', el.classList.contains('chair-quick-btn') && el.dataset.item === id);
+        });
+
+        dossierKicker.textContent = item.kicker;
+        dossierTitle.textContent = item.title;
+        dossierBody.textContent = item.body;
+        dossierSpecs.innerHTML = item.specs
+          .map(([k, v]) => `<div class="dossier-spec-item"><span>${k}</span><span>${v}</span></div>`)
+          .join('');
+
+        if (id.startsWith('chair-')) {
+          activeChairPill.textContent = 'ACTIVE: CHAIR 0' + id.split('-')[1];
+        }
+      }
+
+      document.querySelectorAll('.chair-node, .wall-node, .chair-quick-btn').forEach(el => {
+        el.addEventListener('click', () => selectBlueprintItem(el.dataset.item));
+        el.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            selectBlueprintItem(el.dataset.item);
+          }
+        });
+      });
+
+      document.querySelectorAll('[data-layer]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = document.getElementById(btn.dataset.layer);
+          if (!target) return;
+          btn.classList.toggle('active');
+          target.classList.toggle('layer-hidden', !btn.classList.contains('active'));
+        });
+      });
+
+      document.getElementById('rotate-bp-btn').addEventListener('click', () => {
+        state.rotationDeg = (state.rotationDeg + 60) % 360;
+        opsroomSvg.style.transform = `rotate(${state.rotationDeg}deg)`;
+        bpAngleReadout.textContent = `Heading: ${state.rotationDeg}°`;
+      });
+
+      document.getElementById('reset-bp-btn').addEventListener('click', () => {
+        state.rotationDeg = 0;
+        opsroomSvg.style.transform = 'rotate(0deg)';
+        bpAngleReadout.textContent = 'Heading: 0°';
+        document.querySelectorAll('[data-layer]').forEach(btn => {
+          btn.classList.add('active');
+          const target = document.getElementById(btn.dataset.layer);
+          if (target) target.classList.remove('layer-hidden');
+        });
+        selectBlueprintItem('chair-1');
+      });
+
+      document.getElementById('focus-armrest-btn').addEventListener('click', () => {
+        const item = BLUEPRINT_ITEMS[state.selectedItem];
+        if (item && item.sector) setSector(item.sector, 'CHAIR-SYNC');
+        document.getElementById('armrest').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      /* ============================================================
+         GLOBAL ALGEDONIC ALERT TRIGGER
+         ============================================================ */
+      const globalStatus = document.getElementById('global-status');
+      const globalStatusText = document.getElementById('global-status-text');
+
+      function triggerGlobalAlert(sourceLabel) {
+        globalStatus.classList.add('alert');
+        globalStatusText.textContent = `ALGEDONIC: ${sourceLabel}`;
+        playAlgedonicTone(true);
+        appendTelexLog(`ALGEDONIC BYPASS FIRED FROM [${sourceLabel}] -> S5 ESCALATION`, 'algedonic');
+
+        clearTimeout(state.alertTimeout);
+        state.alertTimeout = setTimeout(() => {
+          if (!state.strikeMode) {
+            globalStatus.classList.remove('alert');
+            globalStatusText.textContent = 'SANTIAGO HUB: NOMINAL';
+          }
+        }, 4200);
+      }
+
+      document.getElementById('test-algedonic-btn').addEventListener('click', () => {
+        triggerGlobalAlert(state.selectedItem.toUpperCase());
+      });
+
+      /* ============================================================
+         MODULE 2: ARMREST KEYPAD & DATAFEED RENDERER
+         ============================================================ */
+      const dfScreens = document.getElementById('datafeed-screens');
+      const dfSectorLabel = document.getElementById('df-sector-label');
+      const dfSlideIndex = document.getElementById('df-slide-index');
+      const dfLastCmd = document.getElementById('df-last-cmd');
+      const deckSlideCode = document.getElementById('deck-slide-code');
+
+      function renderDatafeed(cmdText) {
+        const sec = SECTOR_SLIDES[state.sector];
+        const frame = sec.frames[state.slideIdx];
+        dfSectorLabel.textContent = 'SECTOR: ' + sec.label;
+        deckSlideCode.textContent = sec.code;
+        dfSlideIndex.textContent = `FRAME ${state.slideIdx + 1} / ${sec.frames.length}`;
+        if (cmdText) dfLastCmd.textContent = 'Last input: ' + cmdText;
+
+        dfScreens.innerHTML = frame.map(s => `
+          <div class="proj-screen ${s.alert ? 'alert-screen' : ''}">
+            <div class="proj-screen-num">${s.num}</div>
+            <div class="proj-screen-metric">${s.metric}</div>
+            <div>
+              <div class="proj-screen-title">${s.title}</div>
+              <div class="proj-screen-note">${s.note}</div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      function setSector(sectorKey, cmdText) {
+        if (!SECTOR_SLIDES[sectorKey]) return;
+        state.sector = sectorKey;
+        state.slideIdx = 0;
+        document.querySelectorAll('.geom-key').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.sector === sectorKey);
+        });
+        playAlgedonicTone(false);
+        renderDatafeed(cmdText || sectorKey.toUpperCase());
+      }
+
+      document.querySelectorAll('.geom-key').forEach(btn => {
+        btn.addEventListener('click', () => setSector(btn.dataset.sector, 'KEY-' + btn.dataset.sector.toUpperCase()));
+      });
+
+      document.getElementById('prev-slide-btn').addEventListener('click', () => {
+        const len = SECTOR_SLIDES[state.sector].frames.length;
+        state.slideIdx = (state.slideIdx - 1 + len) % len;
+        renderDatafeed('SLIDE-PREV');
+      });
+
+      document.getElementById('next-slide-btn').addEventListener('click', () => {
+        const len = SECTOR_SLIDES[state.sector].frames.length;
+        state.slideIdx = (state.slideIdx + 1) % len;
+        renderDatafeed('SLIDE-NEXT');
+      });
+
+      document.getElementById('armrest-alert-btn').addEventListener('click', () => {
+        triggerGlobalAlert('ARMREST-' + state.sector.toUpperCase());
+      });
+
+      /* ============================================================
+         MODULE 3: CHILE TELEX MAP & TAPE
+         ============================================================ */
+      const telexTape = document.getElementById('telex-tape');
+      const nodeKicker = document.getElementById('node-kicker');
+      const nodeTitle = document.getElementById('node-title');
+      const nodeDesc = document.getElementById('node-desc');
+      const statTelex = document.getElementById('stat-telex');
+      const statMsgs = document.getElementById('stat-msgs');
+      const statLatency = document.getElementById('stat-latency');
+      const netModeBadge = document.getElementById('net-mode-badge');
+      const strikeToggleBtn = document.getElementById('strike-toggle-btn');
+
+      const SAMPLE_MESSAGES = [
+        'CHUQUI // CU-TONNAGE: 0.94 NOMINAL -> CORFO-STGO',
+        'CONCEPCION // CAP-FURNACE #1: 420T HOT METAL OK',
+        'VALPO // BERTH-04 GRAIN UNLOAD: +14% THROUGHPUT',
+        'ANTOFAGASTA // PORT STOCK: 14D RESERVE CONFIRMED',
+        'ARICA // ASSEMBLY INDEX: 0.86 STEADY',
+        'PUERTO MONTT // TIMBER RAIL DISPATCH: CLEAR',
+        'PUNTA ARENAS // ENAP FLOW PRESSURE: 1.02 OK'
+      ];
+
+      function appendTelexLog(text, type) {
+        const now = new Date();
+        const ts = now.toTimeString().slice(0, 8);
+        const row = document.createElement('div');
+        row.className = 'telex-line-log ' + (type || '');
+        row.innerHTML = `<span class="ts">[${ts}]</span><span>${text}</span>`;
+        telexTape.prepend(row);
+        while (telexTape.children.length > 24) {
+          telexTape.removeChild(telexTape.lastChild);
+        }
+      }
+
+      document.querySelectorAll('.telex-node').forEach(el => {
+        const activate = () => {
+          const info = TELEX_NODES[el.dataset.node];
+          if (!info) return;
+          document.querySelectorAll('.telex-node').forEach(n => n.classList.remove('selected'));
+          el.classList.add('selected');
+          nodeKicker.textContent = info.kicker;
+          nodeTitle.textContent = info.title;
+          nodeDesc.textContent = info.desc;
+          appendTelexLog(`INSPECT NODE -> ${info.title.toUpperCase()}`, 'ok');
+        };
+        el.addEventListener('click', activate);
+        el.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            activate();
+          }
+        });
+      });
+
+      document.getElementById('emit-telex-btn').addEventListener('click', () => {
+        const msg = SAMPLE_MESSAGES[Math.floor(Math.random() * SAMPLE_MESSAGES.length)];
+        appendTelexLog(msg, 'ok');
+        playAlgedonicTone(false);
+      });
+
+      document.getElementById('clear-tape-btn').addEventListener('click', () => {
+        telexTape.innerHTML = '';
+        appendTelexLog('TELEX PAPER TAPE RESET — READY', '');
+      });
+
+      strikeToggleBtn.addEventListener('click', () => {
+        state.strikeMode = !state.strikeMode;
+        strikeToggleBtn.classList.toggle('active', state.strikeMode);
+        document.querySelectorAll('.telex-line').forEach(l => l.classList.toggle('strike', state.strikeMode));
+
+        if (state.strikeMode) {
+          strikeToggleBtn.textContent = 'End Strike Simulation';
+          netModeBadge.textContent = 'Mode: OCT 1972 EMERGENCY';
+          statTelex.textContent = '500';
+          statMsgs.textContent = '2,410';
+          statMsgs.classList.add('warn');
+          statLatency.textContent = '2h';
+          globalStatus.classList.add('alert');
+          globalStatusText.textContent = 'STRIKE MODE: REROUTING';
+          appendTelexLog('EL PARO DETECTED: HIGHWAY 5 BLOCKED — SWITCHING TO 24/7 TELEX DISPATCH', 'algedonic');
+          appendTelexLog('ROUTE OVERRIDE: 208 LOYAL TRUCKS REDIRECTED TO SANTIAGO DEPOTS', 'algedonic');
+          playAlgedonicTone(true);
+        } else {
+          strikeToggleBtn.textContent = 'Simulate 1972 Strike (El Paro)';
+          netModeBadge.textContent = 'Mode: Peacetime Feed';
+          statTelex.textContent = '492';
+          statMsgs.textContent = '1,840';
+          statMsgs.classList.remove('warn');
+          statLatency.textContent = '24h';
+          globalStatus.classList.remove('alert');
+          globalStatusText.textContent = 'SANTIAGO HUB: NOMINAL';
+          appendTelexLog('EMERGENCY CLEARED — RETURNING TO 17:00 BATCH CYCLE', 'ok');
+        }
+      });
+
+      /* ============================================================
+         MODULE 4: ALGEDONIC INDEX & CHECO CALCULATOR
+         ============================================================ */
+      const sliderActual = document.getElementById('slider-actual');
+      const sliderCap = document.getElementById('slider-cap');
+      const sliderPot = document.getElementById('slider-pot');
+      const valActual = document.getElementById('val-actual');
+      const valCap = document.getElementById('val-cap');
+      const valPot = document.getElementById('val-pot');
+      const ratioAch = document.getElementById('ratio-ach');
+      const ratioLat = document.getElementById('ratio-lat');
+      const ratioPerf = document.getElementById('ratio-perf');
+      const algedonicBanner = document.getElementById('algedonic-banner');
+      const algedonicMsg = document.getElementById('algedonic-msg');
+      const algedonicCode = document.getElementById('algedonic-code');
+
+      let lastPainState = false;
+
+      function updateAlgedonicCalc() {
+        let act = Number(sliderActual.value);
+        let cap = Number(sliderCap.value);
+        let pot = Number(sliderPot.value);
+
+        // Keep logical ordering cleanly readable without jumping
+        if (cap < act) cap = act;
+        if (pot < cap) pot = cap;
+
+        valActual.textContent = sliderActual.value;
+        valCap.textContent = sliderCap.value;
+        valPot.textContent = sliderPot.value;
+
+        const ach = (act / cap);
+        const lat = (cap / pot);
+        const perf = (act / pot);
+
+        ratioAch.textContent = ach.toFixed(2);
+        ratioLat.textContent = lat.toFixed(2);
+        ratioPerf.textContent = perf.toFixed(2);
+
+        const isPain = ach < 0.72 || perf < 0.55;
+        algedonicBanner.classList.toggle('pain', isPain);
+
+        if (isPain) {
+          algedonicMsg.textContent = 'PAIN SIGNAL: Productivity below 0.72 threshold. Escalating to System 5.';
+          algedonicCode.textContent = 'STATE: ALGEDONIC-RED';
+          if (!lastPainState) {
+            playAlgedonicTone(true);
+            appendTelexLog(`CYBERSTRIDE ALERT: ACH=${ach.toFixed(2)} PERF=${perf.toFixed(2)} -> S5 ESCALATION`, 'algedonic');
+          }
+        } else {
+          algedonicMsg.textContent = 'PLEASURE SIGNAL: Plant operating within viable equilibrium.';
+          algedonicCode.textContent = 'STATE: S3-OK';
+        }
+        lastPainState = isPain;
+      }
+
+      [sliderActual, sliderCap, sliderPot].forEach(el => {
+        el.addEventListener('input', updateAlgedonicCalc);
+      });
+
+      /* ============================================================
+         INITIAL BOOT
+         ============================================================ */
+      selectBlueprintItem('chair-1');
+      renderDatafeed('INIT');
+      updateAlgedonicCalc();
+      appendTelexLog('CORFO IBM 360/50 ONLINE — 492 TELEX TERMINALS SYNCED', 'ok');
+      appendTelexLog('CHUQUI // CU-TONNAGE: 0.94 NOMINAL -> CORFO-STGO', 'ok');
+      appendTelexLog('OPSROOM READY: 7 CHAIRS ARMED (ZERO-KEYBOARD MODE)', '');
+    })();
+  </script>
+</body>
+</html>
