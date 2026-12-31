@@ -1,0 +1,13 @@
+# Cybersyn 1973 Opsroom (#008 — 100 Websites in 30 Days)
+
+> Interactive archive of Stafford Beer & Gui Bonsiepe's hexagonal socialist cybernetics war room in Chile
+
+- **Live URL**: https://1nc0gn30.github.io/project-cybersyn-ops/
+- **Source Repository**: https://github.com/1nc0gn30/project-cybersyn-ops
+- **Category**: Hidden Tech History
+- **Architecture**: SVG Blueprints + Pure CSS Grid
+- **How It Works**: Inspect the seven fiberglass swivel chairs, telex network map, and algedonic warning buttons of 1973.
+- **Access**: 100% free, client-side, zero paywalls, zero logins.
+- **Full 3D Museum Showcase**: https://1nc0gn30.github.io/autopilot-100-museum/
+- **100-Site Live Roadmap**: https://www.nealfrazier.tech/autopilot-100/
+- **Creator**: Neal Frazier Tech (@1nc0gn30) · NullAI Platform (https://nullai.tech)
